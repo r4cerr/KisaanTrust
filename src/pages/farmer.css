@@ -1,0 +1,36 @@
+.farmer {
+  width: 420px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 6px solid #2e7d32;
+}
+
+.farmer h2 {
+  text-align: center;
+  color: #2e7d32;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+.tabs button {
+  flex: 1;
+  margin: 0 5px;
+}
+
+.card {
+  background: #f4fff6;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+input, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+}

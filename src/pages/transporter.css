@@ -1,0 +1,19 @@
+.transporter {
+  width: 420px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 6px solid #c62828;
+}
+
+.transporter h2 {
+  text-align: center;
+  color: #c62828;
+}
+
+.card {
+  background: #fff4f4;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
